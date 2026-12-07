@@ -13,3 +13,7 @@ An offline Flutter app for browsing burgers, choosing toppings, and placing demo
 flutter pub get
 flutter run
 ```
+
+## License
+
+Foodgo's original code is available under the [MIT License](LICENSE). Third-party fonts and images are subject to their own terms.
