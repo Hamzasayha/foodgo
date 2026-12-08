@@ -1,6 +1,6 @@
 # Foodgo
 
-An offline Flutter app for browsing burgers, choosing toppings, and placing demo orders. Favorites and order history are saved on your device.
+Flutter app for browsing burgers, choosing toppings, and placing demo orders. Favorites and order history are saved on your device.
 
 ## Screenshots
 
